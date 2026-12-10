@@ -11,11 +11,11 @@ https://dajf.org.uk/scholarships/daiwa-scholarship/scholars/daiwa-scholars-2024
 - **Two-wheel Drive Rover**: Bare-metal C drivers written for a two-wheel robot and built on an STM32 microcontroller. Exploration into PID controllers, hardware decoding, interrupts, UART teleoperation, timers and more. ROS 2 control layer to drive. https://github.com/lewisjsmith/robot-2wd
 
 ### Professional work:
-- Autoware (Open source, Software): https://github.com/autowarefoundation/autoware_tools/tree/main/planning/autoware_route_history
+- Autoware (Open-source, Software): https://github.com/autowarefoundation/autoware_tools/tree/main/planning/autoware_route_history
 
 - Kitt Offices (Professional, Project-lead, Software): https://www.linkedin.com/feed/update/urn:li:activity:7206969715729035264/
 
-- Bolt6 (Professional, Business sector manager): https://www.fivb.com/volleyball-world-and-bolt6-partner-to-revolutionize-the-sports-challenge-system/
+- Bolt6 (Professional, Business Sector Manager): https://www.fivb.com/volleyball-world-and-bolt6-partner-to-revolutionize-the-sports-challenge-system/
 
 <!--
 **lewisjsmith/lewisjsmith** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
